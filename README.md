@@ -1,6 +1,7 @@
 # Smart-lost-and-found-mangement-system-
 
-US-1: As a student,I want to register on the system so that I can participate in activities.
+## US-1
+-As a student,I want to register on the system so that I can participate in activities.
 US-2:As a student, I want to log in securely so that my data remains protected.
 US-3:As a student, I want to view upcoming events so that I can choose events of interest.
 US-4:As a student, I want to register for an event so that my participation is recorded.
